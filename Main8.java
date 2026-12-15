@@ -2,7 +2,6 @@
 import java.util.Scanner;
 
 public class Main8{
-
     static class Node {
         int val;
         Node prev;
